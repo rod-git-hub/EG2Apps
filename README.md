@@ -49,7 +49,7 @@ Everything is saved on the phone. Nothing goes anywhere else.
 |---|---|
 | **Glasses** | Even Realities G2 (the R1 ring is optional) |
 | **Phone** | The Even Realities app, 2.2.10 or later |
-| **To build it yourself** | Node.js 24.22.1 or a later 24.x, git; an Even developer account to install your build |
+| **To build it yourself** | Node.js 24.22.3 or a later 24.x, git; an Even developer account to install your build |
 
 ## 🚀 Install
 

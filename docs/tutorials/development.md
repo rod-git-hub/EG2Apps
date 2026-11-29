@@ -17,7 +17,7 @@ use the apps, install them from Even Hub instead ([install.md](install.md)); the
 
 | | |
 |---|---|
-| **Node.js** | 24.22.1 or a later 24.x (`engine-strict` refuses other versions) |
+| **Node.js** | 24.22.3 or a later 24.x (`engine-strict` refuses other versions; 24.22.3 is a security release) |
 | **git** | Any recent version |
 | **Computer** | Linux x86-64 is what's tested; the simulator also ships for macOS and Windows |
 | **For the phone** | G2 glasses, the Even Realities app with **Developer Mode** on, and the phone on the same network as the computer |
@@ -137,7 +137,7 @@ Packs are reproducible: the same commit builds the same `.ehpk`, byte for byte (
 
 | Problem | Try |
 |---|---|
-| `npm ci` refuses: wrong Node.js version | Install Node.js 24.22.1 or a later 24.x |
+| `npm ci` refuses: wrong Node.js version | Install Node.js 24.22.3 or a later 24.x |
 | The phone can't open the QR page | Same network? Firewall open for port 5173? Even: "Wi-Fi AP isolation blocks phone-to-laptop": try a phone hotspot |
 | Simulator: the glasses stay black | Wait a few seconds after it starts; check the preview is running on that port |
 | Simulator: nothing reacts to input | The app's page must be on screen; restart the simulator |
