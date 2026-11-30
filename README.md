@@ -8,7 +8,6 @@ account, no internet: your data stays on your phone.
 > **Get the apps from Even Hub,** inside the Even Realities app on your phone: find **EG2Notes** or
 > **EG2Presentation** and tap Install. You don't need anything from this page to use them. This repository is the
 > apps' **open-source code**, published so anyone can read how they work and check what they do with your data.
-> *(Both apps were submitted to Even Hub on 22 October 2026 and appear there once Even Realities approves them.)*
 
 <p align="center">
   <img src="docs/img/eg2notes/glasses-02-checklist.png" alt="EG2Notes: a checklist on the glasses" width="420">
@@ -143,8 +142,8 @@ More in [docs/tutorials/user-guide.md](docs/tutorials/user-guide.md).
 | EG2Notes | 1.0.2 | Faster, safer handling of very long pasted or imported text |
 | EG2Presentation | 1.1.0 | Tick and untick topics on the glasses; swipe to the next or previous topic |
 
-Version 1.0.1 of both apps was submitted to Even Hub for review on 22 October 2026; the newer versions go through Even's
-review next. Once approved, install them from Even Hub. All changes: [CHANGELOG.md](CHANGELOG.md).
+Version 1.0.1 of both apps is on Even Hub. The newer versions above go through Even's review next and reach Even Hub
+once approved. All changes: [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

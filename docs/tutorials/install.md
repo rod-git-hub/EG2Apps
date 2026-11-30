@@ -25,8 +25,7 @@ optional. All screenshots use made-up data.
 ## 2. Install
 
 **From Even Hub (the usual way):** in the Even Realities app on your phone, open Even Hub, find **EG2Notes** or
-**EG2Presentation**, and install it. Nothing else to download. (Submitted on 22 October 2026: the apps appear in Even
-Hub once Even Realities approves them.)
+**EG2Presentation**, and install it. Nothing else to download.
 
 **As a beta tester:** the developer invites your Even account's email. Even's steps
 ([Beta testing](https://hub.evenrealities.com/docs/test/beta-testing)): accept the invitation email, then in the Even
