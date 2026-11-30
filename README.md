@@ -142,8 +142,8 @@ More in [docs/tutorials/user-guide.md](docs/tutorials/user-guide.md).
 | EG2Notes | 1.0.2 | Faster, safer handling of very long pasted or imported text |
 | EG2Presentation | 1.1.0 | Tick and untick topics on the glasses; swipe to the next or previous topic |
 
-Version 1.0.1 of both apps is on Even Hub. The newer versions above go through Even's review next and reach Even Hub
-once approved. All changes: [CHANGELOG.md](CHANGELOG.md).
+Install them from Even Hub, which offers the latest version Even Realities has approved. All changes:
+[CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
