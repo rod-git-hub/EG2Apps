@@ -6,7 +6,7 @@
   "license": "Apache-2.0",
   "type": "module",
   "engines": {
-    "node": ">=24.22.3 <25"
+    "node": ">=24.24.0 <25"
   },
   "workspaces": [
     "packages/shared",
@@ -28,8 +28,8 @@
   },
   "devDependencies": {
     "@evenrealities/evenhub-simulator": "0.9.5",
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "typescript": "7.0.2",
-    "vite": "8.4.0"
+    "vite": "8.4.3"
   }
 }

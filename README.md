@@ -48,7 +48,7 @@ Everything is saved on the phone. Nothing goes anywhere else.
 |---|---|
 | **Glasses** | Even Realities G2 (the R1 ring is optional) |
 | **Phone** | The Even Realities app, 2.2.10 or later |
-| **To build it yourself** | Node.js 24.22.3 or a later 24.x, git; an Even developer account to install your build |
+| **To build it yourself** | Node.js 24.24.0 or a later 24.x, git; an Even developer account to install your build |
 
 ## 🚀 Install
 
@@ -120,7 +120,7 @@ docs/                  tutorials, how-to guides, reference, explanation (index: 
 ## 🧪 Tested with
 
 Even G2 glasses and the R1 ring with the latest Even Realities app and firmware (Android); Even Hub SDK 0.0.16, CLI
-0.2.0 and simulator 0.9.5; Node.js 24.22 on Linux x86-64.
+0.2.0 and simulator 0.9.5; Node.js 24.24 on Linux x86-64.
 
 ## 📸 Screenshots
 
